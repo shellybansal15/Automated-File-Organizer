@@ -1,6 +1,9 @@
 # Auto File Organizer
 
-A Python program that automatically organizes files in the Downloads folder.
+A Python-based automation tool designed to keep your directories clean and organized without the hassle of manually sorting files. It automatically organizes files into categorized folders based on their file types, helping reduce clutter and making file management easier.
+
+Built to simplify everyday file management through automation, this project runs in the background and takes care of organizing files with minimal manual intervention.
+
 
 ## Features
 
